@@ -1,16 +1,146 @@
-## Hi there 👋
+# Hi, I'm Simone 👋
 
-<!--
-**ink7011/ink7011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Product Builder · AI GTM · Agent Systems**
 
-Here are some ideas to get you started:
+> Building things at the edge of AI, products, and people.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I turn emerging AI capabilities into **products, workflows, and experiences** — AI-native products, agent systems, and interactive learning.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI-Product%20Builder-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI-GTM-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/Agents-Skills%20%26%20Workflows-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AE-245%20Questions%20Shipped-111111?style=flat-square" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/xinnan-ye-986b70386/">LinkedIn</a>
+  ·
+  <a href="https://x.com/MaoShu57068">X</a>
+  ·
+  <a href="https://www.xiaohongshu.com/user/profile/5b614960ebde120001530649">Xiaohongshu</a>
+</p>
+
+---
+
+## 🚀 Flagship
+
+### 🎮 [AI PM Exam Games · SHUAMONE 耍门](https://github.com/ink7011/ai-pm-exam-games)
+
+**Turn AI Product Management prep into a game.** A Chinese-language learning world that remembers who you are.
+
+▶️ **Play now:** [ink7011.github.io/ai-pm-exam-games](https://ink7011.github.io/ai-pm-exam-games/)
+
+- **245 original questions** with explanations · 11 concept towers + 6 company-style towers
+- **10-week RPG storyline, 4 endings** — decisions move real metrics
+- **Shadow Revenge**: wrong answers return as shadows; two correct answers in a row to purify (spaced repetition in disguise)
+- Ships beyond the web: **WeChat Mini Program + Agent Skill + in-app quiz formats**
+
+`AI Product` `Game Design` `Agent Skills` `Interactive Learning`
+
+---
+
+## 🤖 Also Building
+
+<table>
+<tr>
+<td width="50%">
+
+### AI Agents & Workflows
+
+Agents that reduce repetitive coordination and turn fragmented conversations into structured information.
+
+`Agents` `Automation` `Community Intelligence`
+
+</td>
+<td width="50%">
+
+### AI GTM & Builder Ecosystems
+
+How AI products reach developers, builders, and global communities — from hackathons to ecosystems.
+
+`GTM` `Growth` `Community`
+
+</td>
+</tr>
+</table>
+
+---
+
+## ⭐ Selected Projects
+
+### 🤖 [Discord × Feishu/Lark Community Agent](https://github.com/ink7011/discord-feishu-lark-community-agent)
+Community communication meets AI workflows — from fragmented chats to structured information.
+
+### 📈 [AI Content Strategy Agent](https://github.com/ink7011/AI-content-strategy-agent)
+Content intelligence beyond generation: **research → analysis → strategy → execution**.
+
+### 🌍 [Z.AI Hackathon Platform Guide](https://github.com/ink7011/zai-hackathon-platform-guide)
+Mapping AI hackathons and the infrastructure that helps builders start on frontier AI.
+
+---
+
+## 🧭 Background
+
+Started in **Communication** → moved into **frontier AI** → now building products.
+
+The work sits between technology, product, and commercialization:
+
+* 🤖 Foundation-model communication & global AI product marketing
+* 🛠 0→1 AI product building & experiments
+* 📈 Growth, communities & builder ecosystems
+
+> **What can AI do? What should we build? Who will use it? How do we get it into the world?**
+
+---
+
+## 🧠 How I Build
+
+```text
+Observe → Find a real problem → Prototype with AI → Ship small → Learn → Build again
+```
+
+I don't believe every idea needs a startup. Some need a prototype, a workflow, a game — or just a test.
+
+> **Build first. Learn by shipping.**
+
+---
+
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ink7011&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ink7011&layout=compact&hide_border=true&theme=transparent" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=ink7011&hide_border=true&theme=transparent" />
+</p>
+
+---
+
+## 🧩 Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/LLMs-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/AI%20Agents-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/Python-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/JavaScript-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/SQL-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/Product-111111?style=flat-square" />
+</p>
+
+---
+
+## 🫶 Find Me
+
+* 💼 **LinkedIn:** [Simone Ye](https://www.linkedin.com/in/xinnan-ye-986b70386/)
+* 🐦 **X:** [Simone Ye](https://x.com/MaoShu57068)
+* 📕 **Xiaohongshu:** [Simone Ye](https://www.xiaohongshu.com/user/profile/5b614960ebde120001530649) — 小红书同名，中文内容主阵地
+* 🎮 **Play:** [SHUAMONE 耍门](https://ink7011.github.io/ai-pm-exam-games/)
+
+<br>
+
+<p align="center">
+  <strong>Build → Ship → Learn → Repeat.</strong>
+</p>
