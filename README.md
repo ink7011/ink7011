@@ -31,12 +31,14 @@ I turn emerging AI capabilities into **products, workflows, and experiences** �
 
 ▶️ **Play now:** [ink7011.github.io/ai-pm-exam-games](https://ink7011.github.io/ai-pm-exam-games/)
 
-- **245 original questions** with explanations · 11 concept towers + 6 company-style towers
-- **10-week RPG storyline, 4 endings** — decisions move real metrics
+- **Three simulations**: 10-week AI Product RPG (decisions move real metrics) · Concept Tower (245+ original questions across 17 towers, every option explained) · One-Person Company (10 founder decisions, $0 → first $1K MRR)
+- **Career layer**: a learner model turns real play into a skill map, daily quests and a career journey — the world remembers who you are
 - **Shadow Revenge**: wrong answers return as shadows; two correct answers in a row to purify (spaced repetition in disguise)
-- Ships beyond the web: **WeChat Mini Program + Agent Skill + in-app quiz formats**
+- **Notebook & term index**: bookmark any question worth a re-read; a glossary index built live from the deck itself
+- **Dreamy light brand + soundscape**: hand-drawn SVG cast, cinematic cloud-and-moon scenes, synthwave BGM and 15 programmatic SFX
+- Zero-dependency vanilla JS · offline-ready PWA · 218-assertion smoke suite
 
-`AI Product` `Game Design` `Agent Skills` `Interactive Learning`
+`AI Product` `Game Design` `Interactive Learning` `Web Audio` `SVG Art`
 
 ---
 
