@@ -111,12 +111,12 @@ I don't believe every idea needs a startup. Some need a prototype, a workflow, a
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ink7011&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ink7011&layout=compact&hide_border=true&theme=transparent" height="165" />
+  <img src="https://ghchart.rshah.org/3A729B/ink7011" alt="ink7011's contribution chart" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ink7011&hide_border=true&theme=transparent" />
+  <img src="https://img.shields.io/github/followers/ink7011?label=Followers&style=social" />
+  <img src="https://img.shields.io/github/stars/ink7011?affiliations=OWNER&style=social" />
 </p>
 
 ---
