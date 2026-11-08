@@ -10,7 +10,7 @@ I turn emerging AI capabilities into **products, workflows, and experiences** �
   <img src="https://img.shields.io/badge/AI-Product%20Builder-111111?style=flat-square" />
   <img src="https://img.shields.io/badge/AI-GTM-111111?style=flat-square" />
   <img src="https://img.shields.io/badge/Agents-Skills%20%26%20Workflows-111111?style=flat-square" />
-  <img src="https://img.shields.io/badge/%F0%9F%8E%AE-245%20Questions%20Shipped-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AE-334%20Questions%20Shipped-111111?style=flat-square" />
 </p>
 
 <p align="center">
@@ -31,14 +31,12 @@ I turn emerging AI capabilities into **products, workflows, and experiences** �
 
 ▶️ **Play now:** [ink7011.github.io/ai-pm-exam-games](https://ink7011.github.io/ai-pm-exam-games/)
 
-- **Three simulations**: 10-week AI Product RPG (decisions move real metrics) · Concept Tower (245+ original questions across 17 towers, every option explained) · One-Person Company (10 founder decisions, $0 → first $1K MRR)
-- **Career layer**: a learner model turns real play into a skill map, daily quests and a career journey — the world remembers who you are
+- **334 original questions** with explanations · free foundation tower + 15 concept/skill towers + 9 company-style towers
+- **10-week RPG storyline, 4 endings** — decisions move real metrics
 - **Shadow Revenge**: wrong answers return as shadows; two correct answers in a row to purify (spaced repetition in disguise)
-- **Notebook & term index**: bookmark any question worth a re-read; a glossary index built live from the deck itself
-- **Dreamy light brand + soundscape**: hand-drawn SVG cast, cinematic cloud-and-moon scenes, synthwave BGM and 15 programmatic SFX
-- Zero-dependency vanilla JS · offline-ready PWA · 218-assertion smoke suite
+- Ships beyond the web: **WeChat Mini Program + Agent Skill + in-app quiz formats**
 
-`AI Product` `Game Design` `Interactive Learning` `Web Audio` `SVG Art`
+`AI Product` `Game Design` `Agent Skills` `Interactive Learning`
 
 ---
 
@@ -111,12 +109,12 @@ I don't believe every idea needs a startup. Some need a prototype, a workflow, a
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/3A729B/ink7011" alt="ink7011's contribution chart" />
+  <img src="https://github-readme-stats.vercel.app/api?username=ink7011&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ink7011&layout=compact&hide_border=true&theme=transparent" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/ink7011?label=Followers&style=social" />
-  <img src="https://img.shields.io/github/stars/ink7011?affiliations=OWNER&style=social" />
+  <img src="https://streak-stats.demolab.com/?user=ink7011&hide_border=true&theme=transparent" />
 </p>
 
 ---
