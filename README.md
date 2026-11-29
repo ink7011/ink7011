@@ -40,6 +40,16 @@ I turn emerging AI capabilities into **products, workflows, and experiences** �
 
 ---
 
+### 🧭 [GameTower](https://github.com/ink7011/gametower)
+
+**Explore the unknown. Build your own world.** An open-source Agent Skill that turns unfamiliar industries, technologies, companies, and questions into navigable knowledge worlds — maps, quests, and evidence-driven research.
+
+▶️ **First open-source release:** [GameTower v0.1.0](https://github.com/ink7011/gametower)
+
+`Knowledge Exploration Engine` `Agent Skills` `Research`
+
+---
+
 ## 🤖 Also Building
 
 <table>
@@ -138,6 +148,7 @@ I don't believe every idea needs a startup. Some need a prototype, a workflow, a
 * 🐦 **X:** [Simone Ye](https://x.com/MaoShu57068)
 * 📕 **Xiaohongshu:** [Simone Ye](https://www.xiaohongshu.com/user/profile/5b614960ebde120001530649) — 小红书同名，中文内容主阵地
 * 🎮 **Play:** [SHUAMONE 耍门](https://ink7011.github.io/ai-pm-exam-games/)
+* 🧭 **Explore:** [GameTower](https://github.com/ink7011/gametower) — open-source knowledge exploration engine
 
 <br>
 
