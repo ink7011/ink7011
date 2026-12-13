@@ -34,7 +34,7 @@ I turn emerging AI capabilities into **products, workflows, and experiences** â€
 
 <p align="center">
   <a href="https://ink7011.github.io/shuamones-island/">
-    <img src="https://raw.githubusercontent.com/ink7011/shuamones-island/main/docs/screenshots/01-island.jpg" alt="SHUAMONE'S ISLAND" width="640" />
+    <img src="https://raw.githubusercontent.com/ink7011/shuamones-island/main/docs/design-cards/private-living-world.png" alt="SHUAMONE'S ISLAND" width="640" />
   </a>
 </p>
 
