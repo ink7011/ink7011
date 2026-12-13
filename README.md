@@ -4,12 +4,13 @@
 
 > Building things at the edge of AI, products, and people.
 
-I turn emerging AI capabilities into **products, workflows, and experiences** — AI-native products, agent systems, and interactive learning.
+I turn emerging AI capabilities into **products, workflows, and experiences** — AI-native products, agent systems, and playable worlds.
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI-Product%20Builder-111111?style=flat-square" />
   <img src="https://img.shields.io/badge/AI-GTM-111111?style=flat-square" />
   <img src="https://img.shields.io/badge/Agents-Skills%20%26%20Workflows-111111?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%9D%EF%B8%8F-3D%20World%20Shipped-111111?style=flat-square" />
   <img src="https://img.shields.io/badge/%F0%9F%8E%AE-334%20Questions%20Shipped-111111?style=flat-square" />
 </p>
 
@@ -23,7 +24,27 @@ I turn emerging AI capabilities into **products, workflows, and experiences** �
 
 ---
 
-## 🚀 Flagship
+## 🚀 Flagship — Three Worlds You Can Enter
+
+### 🏝️ [SHUAMONE'S ISLAND](https://github.com/ink7011/shuamones-island)
+
+**A world worth getting lost in.** A browser-native 3D private island — walk it, drive it, fly it, dive it.
+
+▶️ **Play now:** [ink7011.github.io/shuamones-island](https://ink7011.github.io/shuamones-island/)
+
+<p align="center">
+  <a href="https://ink7011.github.io/shuamones-island/">
+    <img src="https://raw.githubusercontent.com/ink7011/shuamones-island/main/docs/screenshots/01-island.jpg" alt="SHUAMONE'S ISLAND" width="640" />
+  </a>
+</p>
+
+- **Everything original**: every model authored in Blender, procedural terrain & ecology, day cycle, living reef — no third-party assets
+- **A fully synthesized soundtrack** — the score and every sound effect generated with Web Audio at runtime
+- **No game engine** — Three.js + TypeScript, ~150 KB of game code
+
+`3D World` `Three.js` `Blender` `Web Audio` `Game Design`
+
+---
 
 ### 🎮 [AI PM Exam Games · SHUAMONE 耍门](https://github.com/ink7011/ai-pm-exam-games)
 
@@ -147,6 +168,7 @@ I don't believe every idea needs a startup. Some need a prototype, a workflow, a
 * 💼 **LinkedIn:** [Simone Ye](https://www.linkedin.com/in/xinnan-ye-986b70386/)
 * 🐦 **X:** [Simone Ye](https://x.com/MaoShu57068)
 * 📕 **Xiaohongshu:** [Simone Ye](https://www.xiaohongshu.com/user/profile/5b614960ebde120001530649) — 小红书同名，中文内容主阵地
+* 🏝️ **Play:** [SHUAMONE'S ISLAND](https://ink7011.github.io/shuamones-island/) — a 3D world worth getting lost in
 * 🎮 **Play:** [SHUAMONE 耍门](https://ink7011.github.io/ai-pm-exam-games/)
 * 🧭 **Explore:** [GameTower](https://github.com/ink7011/gametower) — open-source knowledge exploration engine
 
