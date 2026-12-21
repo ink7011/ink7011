@@ -109,6 +109,15 @@ Content intelligence beyond generation: **research → analysis → strategy →
 ### 🌍 [Z.AI Hackathon Platform Guide](https://github.com/ink7011/zai-hackathon-platform-guide)
 Mapping AI hackathons and the infrastructure that helps builders start on frontier AI.
 
+### 🌐 [Global AI Showcase](https://github.com/ink7011/global-ai-showcase)
+A global archive of real AI creations, interactive demos, and foundation model capabilities.
+
+▶️ **Live Website:** [ink7011.github.io/global-ai-showcase](https://ink7011.github.io/global-ai-showcase/)
+
+▶️ **GitHub Repository:** [ink7011/global-ai-showcase](https://github.com/ink7011/global-ai-showcase)
+
+`Demo First` `Evidence First` `Global by Design`
+
 ---
 
 ## 🧭 Background
