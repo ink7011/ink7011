@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img" aria-labelledby="title desc">
+  <title id="title">Simone Ye — Independent AI Product Builder</title>
+  <desc id="desc">SHUAMONE personal studio. Products, agent systems, research and intelligence, and creative experiments.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB08E"/>
+      <stop offset="0.52" stop-color="#F48E83"/>
+      <stop offset="1" stop-color="#D99ABD"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="420" fill="#F6F2EC"/>
+
+  <!-- Quiet editorial grid -->
+  <g stroke="#191817" stroke-width="1" opacity="0.055">
+    <line x1="72" y1="0" x2="72" y2="420"/>
+    <line x1="520" y1="0" x2="520" y2="420"/>
+    <line x1="960" y1="0" x2="960" y2="420"/>
+    <line x1="1120" y1="0" x2="1120" y2="420"/>
+    <line x1="1528" y1="0" x2="1528" y2="420"/>
+  </g>
+
+  <circle cx="1510" cy="340" r="170" fill="url(#accent)" opacity="0.18"/>
+  <circle cx="1510" cy="340" r="118" fill="none" stroke="#D98F91" stroke-width="1" opacity="0.35"/>
+
+  <line x1="72" y1="58" x2="1528" y2="58" stroke="#1B1A18" stroke-width="1" opacity="0.7"/>
+  <text x="72" y="42" fill="#1B1A18" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3.2">SHUAMONE / PERSONAL STUDIO</text>
+  <text x="1528" y="42" text-anchor="end" fill="#5E5954" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.2">INDEPENDENT AI-NATIVE PROJECTS</text>
+
+  <text x="68" y="211" fill="#171614" font-family="Georgia, 'Times New Roman', serif" font-size="112" letter-spacing="-3.5">SIMONE YE</text>
+  <text x="76" y="270" fill="#24211F" font-family="Arial, Helvetica, sans-serif" font-size="27" letter-spacing="0.3">Independent AI Product Builder</text>
+  <text x="76" y="316" fill="#6A645E" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.2">BUILDING PRODUCTS, SYSTEMS &amp; INTERACTIVE EXPERIENCES</text>
+
+  <line x1="960" y1="100" x2="960" y2="318" stroke="#1B1A18" stroke-width="1" opacity="0.28"/>
+
+  <text x="1032" y="105" fill="#777069" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.5">BUILDING ACROSS</text>
+  <text x="1032" y="151" fill="#1D1B19" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1.1"><tspan fill="#C87669">01</tspan><tspan dx="22">PRODUCTS</tspan></text>
+  <text x="1032" y="197" fill="#1D1B19" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1.1"><tspan fill="#C87669">02</tspan><tspan dx="22">AGENT SYSTEMS</tspan></text>
+  <text x="1032" y="243" fill="#1D1B19" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1.1"><tspan fill="#C87669">03</tspan><tspan dx="22">RESEARCH &amp; INTELLIGENCE</tspan></text>
+  <text x="1032" y="289" fill="#1D1B19" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="1.1"><tspan fill="#C87669">04</tspan><tspan dx="22">CREATIVE EXPERIMENTS</tspan></text>
+
+  <rect x="72" y="346" width="168" height="5" fill="url(#accent)"/>
+  <line x1="240" y1="348.5" x2="1528" y2="348.5" stroke="#1B1A18" stroke-width="1" opacity="0.16"/>
+  <text x="72" y="390" fill="#655F59" font-family="Arial, Helvetica, sans-serif" font-size="12" letter-spacing="2.4">OBSERVE / PROTOTYPE / SHIP / LEARN</text>
+  <text x="1528" y="390" text-anchor="end" fill="#45403C" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" letter-spacing="2.1">GITHUB.COM/INK7011</text>
+</svg>
