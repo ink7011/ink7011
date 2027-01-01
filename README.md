@@ -16,7 +16,7 @@ I study how AI changes products, companies, and industries. I share my conclusio
 | --- | --- | --- |
 | [Global AI Discourse Observatory](https://global-ai-discourse-observatory.vercel.app) | 追踪 AI 团队如何公开回应行业议题 | [GitHub](https://github.com/ink7011/global-ai-discourse-observatory) |
 | [Global AI Showcase](https://ink7011.github.io/global-ai-showcase/) | 浏览模型演示，回到原帖核对能力与条件 | [GitHub](https://github.com/ink7011/global-ai-showcase) |
-| [UniPat Interactive Atlas](https://ink7011.github.io/gametower/skills/gametower/examples/unipat-ai/atlas/) | 从产业地图进入技术、公司与商业模式，沿节点查阅研究材料 | [GameTower](https://github.com/ink7011/gametower/tree/main/skills/gametower/examples/unipat-ai/atlas) |
+| [UniPat Interactive Atlas](https://ink7011.github.io/unipat-atlas/) | 从产业地图进入技术、公司与商业模式，沿节点查阅研究材料 | [GitHub](https://github.com/ink7011/unipat-atlas) |
 
 ## 02　Media Studio · 文章与视频
 
